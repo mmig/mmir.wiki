@@ -1,3 +1,4 @@
+----
 Footnote | Description
 ---|---
 <a name="fn1" href="#fn1">[&#8727;]</a> | The Apache Cordova project was started off with the donation of code from PhoneGap. Now PhoneGap is a distribution using the Open Source code base of Cordova.
