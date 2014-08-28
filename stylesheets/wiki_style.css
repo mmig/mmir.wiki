@@ -1,0 +1,16 @@
+.infobox {
+    background: #d5e9f6 url(../images/image007.png) no-repeat left top;
+    border: none;
+    padding: 1.25em 1em 1.25em 48px;
+    margin-left: 0;
+    margin-top: 0.25em;
+}
+
+.settingbox {
+    background: #d5e9f6 url(../images/image008.png) no-repeat left top;
+    border: none;
+    padding: 1.25em 1em 1.25em 48px;
+    margin-left: 0;
+    margin-top: 0.25em;
+}
+
