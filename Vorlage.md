@@ -8,7 +8,7 @@
 # Create Images
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/dfki-flpe/sandbox-test/images/image006.png">
+<img src="https://raw.githubusercontent.com/wiki/mmig/mmir/images/image006.png">
 <br>Figure 4: Basic directory structure for a MMIR application
 </p>
 
@@ -30,7 +30,7 @@ TABLE 4: Basic directory structure for a MMIR application
 
 # WARNING-BOX:
 
-<img align="left" height="20%" src="https://raw.githubusercontent.com/wiki/dfki-flpe/sandbox-test/images/image008.png" alt="attention">
+<img align="left" height="20%" src="https://raw.githubusercontent.com/wiki/mmig/mmir/images/image008.png" alt="attention">
 > WARNINGTEXT Row 1
 >
 > WARNINGTEXT Row 2
