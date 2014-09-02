@@ -41,7 +41,7 @@ An alternative approach is developing cross-platform mobile applications using w
 ## Why Cordova
 Mobile development is a mess. Building applications for the major platforms – iPhone, Android, Windows Mobile, etc. – 
 requires different frameworks and languages. An alternative approach is developing cross-platform mobile applications 
-with HTML, CSS, and JavaScript using <a name="fn1-backlink"></a>Apache Cordova[[&#8727;]](#fn1). Cordova is a HTML5 app platform that allows 
+with HTML, CSS, and JavaScript using <a name="fn1-backlink"></a>Apache Cordova [[&#8727;]](#fn1). Cordova is a HTML5 app platform that allows 
 developers to create native applications with Web technologies and get access to APIs and app stores. Applications built 
 with Cordova are not just like normal mobile web sites. Cordova applications are able to interact with mobile device hardware, 
 such as Accelerometer or GPS, in a way that is (currently) not available for normal web applications. The resulting 
