@@ -39,11 +39,19 @@ Building mobile web apps is a good way for creating portable solutions. It is an
 An alternative approach is developing cross-platform mobile applications using web technologies as well as native code. Such applications are able to interact with mobile device hardware, such as Accelerometer or GPS (native part), but they can implement all other functionalities web-based. For more details, see chapter Why Cordova __[TODO: LINK]__.
 
 ## Why Cordova
-Mobile development is a mess. Building applications for the major platforms – iPhone, Android, Windows Mobile, etc. – requires different frameworks and languages. An alternative approach is developing cross-platform mobile applications with HTML, CSS, and JavaScript using Apache Cordova [ [&#8727;] ](#fn1). Cordova is a HTML5 app platform that allows developers to create native applications with Web technologies and get access to APIs and app stores. Applications built with Cordova are not just like normal mobile web sites. Cordova applications are able to interact with mobile device hardware, such as Accelerometer or GPS, in a way that is (currently) not available for normal web applications. The resulting applications are hybrid, which means that they are neither truly native (all layout rendering is done via the web view instead of the platform's native UI framework) nor purely web based (they are not just web apps and have access to part of the device APIs).
+Mobile development is a mess. Building applications for the major platforms – iPhone, Android, Windows Mobile, etc. – 
+requires different frameworks and languages. An alternative approach is developing cross-platform mobile applications 
+with HTML, CSS, and JavaScript using <a name="fn1-backlink">Apache Cordova</a>[[&#8727;]](#fn1). Cordova is a HTML5 app platform that allows 
+developers to create native applications with Web technologies and get access to APIs and app stores. Applications built 
+with Cordova are not just like normal mobile web sites. Cordova applications are able to interact with mobile device hardware, 
+such as Accelerometer or GPS, in a way that is (currently) not available for normal web applications. The resulting 
+applications are hybrid, which means that they are neither truly native (all layout rendering is done via the web view 
+instead of the platform's native UI framework) nor purely web based (they are not just web apps and have access to part 
+of the device APIs).
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/mmig/mmir/images/image002.png">
-<br>Table 1: Comparison of supported features by Cordova on different platforms <a href="#fn2">[&#8224;]</a>
+<br>Table 1: Comparison of supported features by Cordova on different platforms <a name="fn2-backlink"></a><a href="#fn2">[&#8224;]</a>
 </p>
 
 
@@ -53,3 +61,10 @@ jQuery Mobile (jQM) is an open source, touch-optimized web framework developed b
 With jQM developers can create applications that will run on a number of different platforms, not only the major ones (as iOS and Android). jQM is built around the principle of progressive enhancement, meaning any jQM application will work in many browsers, even those that do not support JavaScript. Another important aspect is the small file size of the jQM library, specifically designed for mobile usage.
 
 For more information on jQM visit http://jquerymobile.com/.
+
+
+--
+
+_<a name="fn1" href="#fn1-backlink">[&#8727;]</a> The Apache Cordova project was started off with the donation of code from PhoneGap. Now PhoneGap is a distribution using the Open Source code base of Cordova._
+
+_<a name="fn2" href="#fn2-backlink">[&#8224;]</a> Source: http://phonegap.com/about/feature/_
