@@ -1,5 +1,5 @@
 .infobox {
-    background: #d5e9f6 url(../images/image007.png) no-repeat left top;
+    background: #d5e9f6 url(../images/icon-tech.png) no-repeat left top;
     border: none;
     padding: 1.25em 1em 1.25em 48px;
     margin-left: 0;
@@ -7,7 +7,7 @@
 }
 
 .settingbox {
-    background: #d5e9f6 url(../images/image008.png) no-repeat left top;
+    background: #d5e9f6 url(../images/icon-note.png) no-repeat left top;
     border: none;
     padding: 1.25em 1em 1.25em 48px;
     margin-left: 0;

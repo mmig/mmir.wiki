@@ -27,7 +27,7 @@ While using Eclipse as development environment is not strictly required, we reco
 First, you should download and install the Android SDK; you should note the directory where the SDK is installed into, as you may need this information later. Next, install the ADT Plugins (e.g. in Eclipse, using the update site); see also chapter Requirements (p. 31), above.
 
 ### HTML Editing
-*Hint:* If your Eclipse environment brings an HTML editor (e.g. as the **EE Developer edition** does)[ [&#8855;] ](#fn4) you can setup Eclipse to use this editor for eHTML files. eHTML is the template format used by the framework, similar to JSP (Java Server Pages) or ASP (Active Server Pages) templates.
+*Hint:* If your Eclipse environment brings an HTML editor (e.g. as the **EE Developer edition** does)[[&#8855;]](#fn4) you can setup Eclipse to use this editor for eHTML files. eHTML is the template format used by the framework, similar to JSP (Java Server Pages) or ASP (Active Server Pages) templates.
 
 For setting the HTML editor as default editor: **Preferences &#8594; General &#8594; Editors &#8594; File Associations**, then in **File types**, add an entry for **\*.ehtml** and set the HTML editor as its default.
 

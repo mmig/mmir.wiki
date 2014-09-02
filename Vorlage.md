@@ -30,7 +30,7 @@ TABLE 4: Basic directory structure for a MMIR application
 
 # WARNING-BOX:
 
-<img align="left" height="20%" src="https://raw.githubusercontent.com/wiki/mmig/mmir/images/image008.png" alt="attention">
+<img align="left" height="20%" src="https://raw.githubusercontent.com/wiki/mmig/mmir/images/icon-note.png" alt="attention">
 > WARNINGTEXT Row 1
 >
 > WARNINGTEXT Row 2
