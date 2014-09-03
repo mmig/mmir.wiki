@@ -41,17 +41,314 @@ An alternative approach is developing cross-platform mobile applications using w
 ## Why Cordova
 Mobile development is a mess. Building applications for the major platforms – iPhone, Android, Windows Mobile, etc. – 
 requires different frameworks and languages. An alternative approach is developing cross-platform mobile applications 
-with HTML, CSS, and JavaScript using <a name="fn1-backlink"></a>Apache Cordova [ [&#8727;] ](#fn1). Cordova is a HTML5 app platform that allows 
-developers to create native applications with Web technologies and get access to APIs and app stores. Applications built 
+with HTML, CSS, and JavaScript using Apache Cordova <a name="fn-phonegap-cordova-backlink">[ [&#8727;]](#fn-phonegap-cordova)</a>.
+Cordova is a HTML5 app platform that allows developers to create native applications with Web technologies and get access to APIs and app stores. Applications built 
 with Cordova are not just like normal mobile web sites. Cordova applications are able to interact with mobile device hardware, 
 such as Accelerometer or GPS, in a way that is (currently) not available for normal web applications. The resulting 
 applications are hybrid, which means that they are neither truly native (all layout rendering is done via the web view 
 instead of the platform's native UI framework) nor purely web based (they are not just web apps and have access to part 
 of the device APIs).
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/wiki/mmig/mmir/images/image002.png">
-<br>Table 1: Comparison of supported features by Cordova on different platforms <a name="fn2-backlink"></a><a href="#fn2">[&#8224;]</a>
+
+<table class="compat" width="100%">
+<thead>
+    <tr>
+        <th>
+        </th>
+<th><tt>amazon-fireos</tt></th>
+        <th><tt>android</tt></th>
+        <th><tt>blackberry10</tt></th>
+        <th><tt>Firefox OS</tt></th>
+        <th><tt>ios</tt></th>
+        <th><tt>Ubuntu</tt></th>
+        <th>
+<tt>wp7</tt> (Windows<br>Phone 7)</th>
+        <th>
+<tt>wp8</tt> (Windows<br>Phone 8)</th>
+        <th>
+<tt>win8</tt><br>(Windows 8)</th>
+<!--        <th><tt>firefoxos</tt></th> -->
+        <th><tt>tizen</tt></th>
+    </tr>
+
+</thead>
+
+<tbody>
+    <tr>
+        <th><a href="guide_cli_index.md.html">cordova<br>CLI</a></th>
+        <td data-col="amazon-fireos" class="y">&#x2713;Mac, Windows, Linux</td>
+        <td data-col="android" class="y">&#x2713;Mac, Windows, Linux</td>
+        <td data-col="blackberry10" class="y">&#x2713;Mac, Windows</td>
+        <td data-col="firefoxos" class="y">&#x2713;Mac, Windows, Linux</td>
+        <td data-col="ios" class="y">&#x2713;Mac</td>
+        <td data-col="ubuntu" class="y">&#x2713;Ubuntu</td>
+        <td data-col="winphone7" class="y">&#x2713;Windows</td>
+        <td data-col="winphone8" class="y">&#x2713;Windows</td>
+        <td data-col="win8" class="y">&#x2713;</td>
+        <td data-col="tizen" class="n">&#x2717;</td>
+    </tr>
+
+    <tr>
+        <th><a href="guide_hybrid_webviews_index.md.html">Embedded<br>WebView</a></th>
+        <td data-col="amazon-fireos" class="y">&#x2713;<a href="guide_platforms_amazonfireos_webview.md.html">(see details)</a></td>
+        <td data-col="android" class="y">&#x2713;<a href="guide_platforms_android_webview.md.html">(see details)</a></td>
+        <td data-col="blackberry10" class="n">&#x2717;</td>
+        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="ios" class="y">&#x2713;<a href="guide_platforms_ios_webview.md.html">(see details)</a></td>
+        <td data-col="ubuntu" class="y">&#x2713;</td>
+        <td data-col="winphone7" class="n">&#x2717;</td>
+        <td data-col="winphone8" class="n">&#x2717;</td>
+        <td data-col="win8" class="n">&#x2717;</td>
+        <td data-col="tizen" class="n">&#x2717;</td>
+    </tr>
+
+    <tr>
+        <th><a href="guide_hybrid_plugins_index.md.html">Plug-in<br>Interface</a></th>
+         <td data-col="amazon-fireos" class="y">&#x2713;<a href="guide_guide_platforms_amazonfireos_plugin.md.html">(see details)</a></td>
+        <td data-col="android" class="y">&#x2713;<a href="guide_guide_platforms_android_plugin.md.html">(see details)</a></td>
+        <td data-col="blackberry10" class="y">&#x2713;<a href="guide_guide_platforms_blackberry10_plugin.md.html">(see details)</a></td>
+        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="ios" class="y">&#x2713;<a href="guide_guide_platforms_ios_plugin.md.html">(see details)</a></td>
+        <td data-col="ubuntu" class="y">&#x2713;</td>
+        <td data-col="winphone7" class="y">&#x2713;<a href="guide_guide_platforms_wp8_plugin.md.html">(see details)</a></td>
+        <td data-col="winphone8" class="y">&#x2713;<a href="guide_guide_platforms_wp8_plugin.md.html">(see details)</a></td>
+        <td data-col="win8" class="y">&#x2713;</td>
+        <td data-col="tizen" class="n">&#x2717;</td>
+    </tr>
+
+    <tr>
+        <th></th>
+        <th colspan="20">Platform APIs</th>
+    </tr>
+
+    <tr>
+        <th><a class="external" href="https://github.com/apache/cordova-plugin-device-motion/blob/master/doc/index.md">Accelerometer</a></th>
+        <td data-col="amazon-fireos" class="y">&#x2713;</td>
+        <td data-col="android" class="y">&#x2713;</td>
+        <td data-col="blackberry10" class="y">&#x2713;</td>
+        <td data-col="firefoxos" class="y">&#x2713;</td>
+        <td data-col="ios" class="y">&#x2713;</td>
+        <td data-col="ubuntu" class="y">&#x2713;</td>
+        <td data-col="winphone7" class="y">&#x2713;</td>
+        <td data-col="winphone8" class="y">&#x2713;</td>
+        <td data-col="win8" class="y">&#x2713;</td>
+        <td data-col="tizen" class="y">&#x2713;</td>
+    </tr>
+
+    <tr>
+        <th><a class="external" href="https://github.com/apache/cordova-plugin-camera/blob/master/doc/index.md">Camera</a></th>
+        <td data-col="amazon-fireos" class="y">&#x2713;</td>
+        <td data-col="android" class="y">&#x2713;</td>
+        <td data-col="blackberry10" class="y">&#x2713;</td>
+        <td data-col="firefoxos" class="y">&#x2713;</td>
+        <td data-col="ios" class="y">&#x2713;</td>
+        <td data-col="ubuntu" class="y">&#x2713;</td>
+        <td data-col="winphone7" class="y">&#x2713;</td>
+        <td data-col="winphone8" class="y">&#x2713;</td>
+        <td data-col="win8" class="y">&#x2713;</td>
+        <td data-col="tizen" class="y">&#x2713;</td>
+    </tr>
+
+    <tr>
+        <th><a class="external" href="https://github.com/apache/cordova-plugin-media-capture/blob/master/doc/index.md">Capture</a></th>
+        <td data-col="amazon-fireos" class="y">&#x2713;</td>
+        <td data-col="android" class="y">&#x2713;</td>
+        <td data-col="blackberry10" class="y">&#x2713;</td>
+        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="ios" class="y">&#x2713;</td>
+        <td data-col="ubuntu" class="y">&#x2713;</td>
+        <td data-col="winphone7" class="y">&#x2713;</td>
+        <td data-col="winphone8" class="y">&#x2713;</td>
+        <td data-col="win8" class="n">&#x2717;</td>
+        <td data-col="tizen" class="n">&#x2717;</td>
+    </tr>
+
+    <tr>
+        <th><a class="external" href="https://github.com/apache/cordova-plugin-device-orientation/blob/master/doc/index.md">Compass</a></th>
+        <td data-col="amazon-fireos" class="y">&#x2713;</td>
+        <td data-col="android" class="y">&#x2713;</td>
+        <td data-col="blackberry10" class="y">&#x2713;</td>
+        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="ios" class="y">&#x2713;(3GS+)</td>
+        <td data-col="ubuntu" class="y">&#x2713;</td>
+        <td data-col="winphone7" class="y">&#x2713;</td>
+        <td data-col="winphone8" class="y">&#x2713;</td>
+        <td data-col="win8" class="y">&#x2713;</td>
+        <td data-col="tizen" class="y">&#x2713;</td>
+    </tr>
+
+    <tr>
+        <th><a class="external" href="https://github.com/apache/cordova-plugin-network-information/blob/master/doc/index.md">Connection</a></th>
+        <td data-col="amazon-fireos" class="y">&#x2713;</td>
+        <td data-col="android" class="y">&#x2713;</td>
+        <td data-col="blackberry10" class="y">&#x2713;</td>
+        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="ios" class="y">&#x2713;</td>
+        <td data-col="ubuntu" class="y">&#x2713;</td>
+        <td data-col="winphone7" class="y">&#x2713;</td>
+        <td data-col="winphone8" class="y">&#x2713;</td>
+        <td data-col="win8" class="y">&#x2713;</td>
+        <td data-col="tizen" class="y">&#x2713;</td>
+    </tr>
+
+    <tr>
+        <th><a class="external" href="https://github.com/apache/cordova-plugin-contacts/blob/master/doc/index.md">Contacts</a></th>
+        <td data-col="amazon-fireos" class="y">&#x2713;</td>
+        <td data-col="android" class="y">&#x2713;</td>
+        <td data-col="blackberry10" class="y">&#x2713;</td>
+        <td data-col="firefoxos" class="y">&#x2713;</td>
+        <td data-col="ios" class="y">&#x2713;</td>
+        <td data-col="ubuntu" class="y">&#x2713;</td>
+        <td data-col="winphone7" class="y">&#x2713;</td>
+        <td data-col="winphone8" class="y">&#x2713;</td>
+        <td data-col="win8" class="n">&#x2717;</td>
+        <td data-col="tizen" class="n">&#x2717;</td>
+    </tr>
+
+    <tr>
+        <th><a class="external" href="https://github.com/apache/cordova-plugin-device/blob/master/doc/index.md">Device</a></th>
+        <td data-col="amazon-fireos" class="y">&#x2713;</td>
+        <td data-col="android" class="y">&#x2713;</td>
+        <td data-col="blackberry10" class="y">&#x2713;</td>
+        <td data-col="firefoxos" class="y">&#x2713;</td>
+        <td data-col="ios" class="y">&#x2713;</td>
+        <td data-col="ubuntu" class="y">&#x2713;</td>
+        <td data-col="winphone7" class="y">&#x2713;</td>
+        <td data-col="winphone8" class="y">&#x2713;</td>
+        <td data-col="win8" class="y">&#x2713;</td>
+        <td data-col="tizen" class="y">&#x2713;</td>
+    </tr>
+
+    <tr>
+        <th><a href="cordova_events_events.md.html">Events</a></th>
+        <td data-col="amazon-fireos" class="y">&#x2713;</td>
+        <td data-col="android" class="y">&#x2713;</td>
+        <td data-col="blackberry10" class="y">&#x2713;</td>
+        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="ios" class="y">&#x2713;</td>
+        <td data-col="ubuntu" class="y">&#x2713;</td>
+        <td data-col="winphone7" class="y">&#x2713;</td>
+        <td data-col="winphone8" class="y">&#x2713;</td>
+        <td data-col="win8" class="y">&#x2713;</td>
+        <td data-col="tizen" class="y">&#x2713;</td>
+    </tr>
+
+    <tr>
+        <th><a class="external" href="https://github.com/apache/cordova-plugin-file/blob/master/doc/index.md">File</a></th>
+        <td data-col="amazon-fireos" class="y">&#x2713;</td>
+        <td data-col="android" class="y">&#x2713;</td>
+        <td data-col="blackberry10" class="y">&#x2713;</td>
+        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="ios" class="y">&#x2713;</td>
+        <td data-col="ubuntu" class="y">&#x2713;</td>
+        <td data-col="winphone7" class="y">&#x2713;</td>
+        <td data-col="winphone8" class="y">&#x2713;</td>
+        <td data-col="win8" class="y">&#x2713;</td>
+        <td data-col="tizen" class="n">&#x2717;</td>
+    </tr>
+
+    <tr>
+        <th><a class="external" href="https://github.com/apache/cordova-plugin-geolocation/blob/master/doc/index.md">Geolocation</a></th>
+        <td data-col="amazon-fireos" class="y">&#x2713;</td>
+        <td data-col="android" class="y">&#x2713;</td>
+        <td data-col="blackberry10" class="y">&#x2713;</td>
+        <td data-col="firefoxos" class="y">&#x2713;</td>
+        <td data-col="ios" class="y">&#x2713;</td>
+        <td data-col="ubuntu" class="y">&#x2713;</td>
+        <td data-col="winphone7" class="y">&#x2713;</td>
+        <td data-col="winphone8" class="y">&#x2713;</td>
+        <td data-col="win8" class="y">&#x2713;</td>
+        <td data-col="tizen" class="y">&#x2713;</td>
+    </tr>
+
+    <tr>
+        <th><a class="external" href="https://github.com/apache/cordova-plugin-globalization/blob/master/doc/index.md">Globalization</a></th>
+        <td data-col="amazon-fireos" class="y">&#x2713;</td>
+        <td data-col="android" class="y">&#x2713;</td>
+        <td data-col="blackberry10" class="n">&#x2717;</td>
+        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="ios" class="y">&#x2713;</td>
+        <td data-col="ubuntu" class="y">&#x2713;</td>
+        <td data-col="winphone7" class="y">&#x2713;</td>
+        <td data-col="winphone8" class="y">&#x2713;</td>
+        <td data-col="win8" class="n">&#x2717;</td>
+        <td data-col="tizen" class="n">&#x2717;</td>
+    </tr>
+
+    <tr>
+        <th><a class="external" href="https://github.com/apache/cordova-plugin-inappbrowser/blob/master/doc/index.md">InAppBrowser</a></th>
+        <td data-col="amazon-fireos" class="y">&#x2713;</td>
+        <td data-col="android" class="y">&#x2713;</td>
+        <td data-col="blackberry10" class="y">&#x2713;</td>
+        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="ios" class="y">&#x2713;</td>
+        <td data-col="ubuntu" class="y">&#x2713;</td>
+        <td data-col="winphone7" class="y">&#x2713;</td>
+        <td data-col="winphone8" class="y">&#x2713;</td>
+        <td data-col="win8" class="p">uses iframe</td>
+        <td data-col="tizen" class="n">&#x2717;</td>
+    </tr>
+
+    <tr>
+        <th><a class="external" href="https://github.com/apache/cordova-plugin-media/blob/master/doc/index.md">Media</a></th>
+        <td data-col="amazon-fireos" class="y">&#x2713;</td>
+        <td data-col="android" class="y">&#x2713;</td>
+        <td data-col="blackberry10" class="y">&#x2713;</td>
+        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="ios" class="y">&#x2713;</td>
+        <td data-col="ubuntu" class="y">&#x2713;</td>
+        <td data-col="winphone7" class="y">&#x2713;</td>
+        <td data-col="winphone8" class="y">&#x2713;</td>
+        <td data-col="win8" class="y">&#x2713;</td>
+        <td data-col="tizen" class="y">&#x2713;</td>
+    </tr>
+
+    <tr>
+        <th><a class="external" href="https://github.com/apache/cordova-plugin-dialogs/blob/master/doc/index.md">Notification</a></th>
+        <td data-col="amazon-fireos" class="y">&#x2713;</td>
+        <td data-col="android" class="y">&#x2713;</td>
+        <td data-col="blackberry10" class="y">&#x2713;</td>
+        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="ios" class="y">&#x2713;</td>
+        <td data-col="ubuntu" class="y">&#x2713;</td>
+        <td data-col="winphone7" class="y">&#x2713;</td>
+        <td data-col="winphone8" class="y">&#x2713;</td>
+        <td data-col="win8" class="y">&#x2713;</td>
+        <td data-col="tizen" class="y">&#x2713;</td>
+    </tr>
+
+    <tr>
+        <th><a class="external" href="https://github.com/apache/cordova-plugin-splashscreen/blob/master/doc/index.md">Splashscreen</a></th>
+        <td data-col="amazon-fireos" class="y">&#x2713;</td>
+        <td data-col="android" class="y">&#x2713;</td>
+        <td data-col="blackberry10" class="y">&#x2713;</td>
+        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="ios" class="y">&#x2713;</td>
+        <td data-col="ubuntu" class="y">&#x2713;</td>
+        <td data-col="winphone7" class="y">&#x2713;</td>
+        <td data-col="winphone8" class="y">&#x2713;</td>
+        <td data-col="win8" class="y">&#x2713;</td>
+        <td data-col="tizen" class="n">&#x2717;</td>
+    </tr>
+
+    <tr>
+        <th><a href="cordova_storage_storage.md.html">Storage</a></th>
+        <td data-col="amazon-fireos" class="y">&#x2713;</td>
+        <td data-col="android" class="y">&#x2713;</td>
+        <td data-col="blackberry10" class="y">&#x2713;</td>
+        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="ios" class="y">&#x2713;</td>
+        <td data-col="ubuntu" class="y">&#x2713;</td>
+        <td data-col="winphone7" class="y">&#x2713;localStorage &amp; indexedDB</td>
+        <td data-col="winphone8" class="y">&#x2713;localStorage &amp; indexedDB</td>
+        <td data-col="win8" class="y">&#x2713;localStorage &amp; indexedDB</td>
+        <td data-col="tizen" class="y">&#x2713;</td>
+    </tr>
+
+</tbody>
+</table>
+<p align="center" class="caption">Table 1: Comparison of supported features by Cordova on different
+platforms <em>(<a href="http://docs.phonegap.com/en/3.5.0/guide_support_index.md.html">source</a>)</em>
 </p>
 
 
@@ -63,8 +360,7 @@ With jQM developers can create applications that will run on a number of differe
 For more information on jQM visit http://jquerymobile.com/.
 
 
---
+----
 
-_<a name="fn1" href="#fn1-backlink">[&#8727;]</a> The Apache Cordova project was started off with the donation of code from PhoneGap. Now PhoneGap is a distribution using the Open Source code base of Cordova._
+_<a name="fn-phonegap-cordova" href="#fn-phonegap-cordova-backlink">[&#8727;]</a> The Apache Cordova project was started off with the donation of code from PhoneGap. Now PhoneGap is a distribution using the Open Source code base of Cordova._
 
-_<a name="fn2" href="#fn2-backlink">[&#8224;]</a> Source: http://phonegap.com/about/feature/_
