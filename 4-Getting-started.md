@@ -13,7 +13,8 @@ For development based on the MMIR Starter Kit application
 
 - Download and install Eclipse (3.4+)
    
-   e.g. the Classic, or EE Developer edition (_recommended_, see also section below [HTML Editing](#html-editing))
+   e.g. the Classic, or EE Developer edition (_recommended_, see also
+   section below [HTML Editing](https://github.com/mmig/mmir/wiki/4-Getting-started#html-editing))
 
 - Download and install Android SDK (2.2+)
 - Download and install ADT Plugin
@@ -61,7 +62,7 @@ Similary, you can use the JavaScript editor as default for opening JSON files, b
 
 First, you should download and install the Android SDK; you should note the directory where the
 SDK is installed into, as you may need this information later. Next, install the ADT Plugins
- (e.g. in Eclipse, using the update site); see also chapter **LINK** Requirements (p. 31), above.
+ (e.g. in Eclipse, using the update site); see also section [Requirements](https://github.com/mmig/mmir/wiki/4-Getting-started#requirements), above.
 
 ### Android Source Code
 For debugging purposes, you may want to configure Eclipse to have access to the Android source code. For Android 4.x you can use the SDK Manager, e.g. in Eclipse in the Java perspective, open **Window &#8594; Android SDK Manager**, expand the entry for the corresponding Android 4.x version and select **Sources for Android SDK** for installing the source. When prompted with No sources attached... for Android code (e.g. during debugging), select the `[Android SDK directory]/sources/[version]` subdirectory for the version currently used in your project from the Android SDK installation directory, e.g. `/android-sdk/sources/android-16`.
