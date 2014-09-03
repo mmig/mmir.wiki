@@ -85,21 +85,21 @@ of the device APIs).
         <td data-col="winphone7" class="y">&#x2713;Windows</td>
         <td data-col="winphone8" class="y">&#x2713;Windows</td>
         <td data-col="win8" class="y">&#x2713;</td>
-        <td data-col="tizen" class="n">&#x2717;</td>
+        <td data-col="tizen" class="n" align="right">&#x2717;</td>
     </tr>
 
     <tr>
         <th><a href="guide_hybrid_webviews_index.md.html">Embedded<br>WebView</a></th>
         <td data-col="amazon-fireos" class="y">&#x2713;<a href="guide_platforms_amazonfireos_webview.md.html">(see details)</a></td>
         <td data-col="android" class="y">&#x2713;<a href="guide_platforms_android_webview.md.html">(see details)</a></td>
-        <td data-col="blackberry10" class="n">&#x2717;</td>
-        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="blackberry10" class="n" align="right">&#x2717;</td>
+        <td data-col="firefoxos" class="n" align="right">&#x2717;</td>
         <td data-col="ios" class="y">&#x2713;<a href="guide_platforms_ios_webview.md.html">(see details)</a></td>
         <td data-col="ubuntu" class="y">&#x2713;</td>
-        <td data-col="winphone7" class="n">&#x2717;</td>
-        <td data-col="winphone8" class="n">&#x2717;</td>
-        <td data-col="win8" class="n">&#x2717;</td>
-        <td data-col="tizen" class="n">&#x2717;</td>
+        <td data-col="winphone7" class="n" align="right">&#x2717;</td>
+        <td data-col="winphone8" class="n" align="right">&#x2717;</td>
+        <td data-col="win8" class="n" align="right">&#x2717;</td>
+        <td data-col="tizen" class="n" align="right">&#x2717;</td>
     </tr>
 
     <tr>
@@ -107,13 +107,13 @@ of the device APIs).
          <td data-col="amazon-fireos" class="y">&#x2713;<a href="guide_guide_platforms_amazonfireos_plugin.md.html">(see details)</a></td>
         <td data-col="android" class="y">&#x2713;<a href="guide_guide_platforms_android_plugin.md.html">(see details)</a></td>
         <td data-col="blackberry10" class="y">&#x2713;<a href="guide_guide_platforms_blackberry10_plugin.md.html">(see details)</a></td>
-        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="firefoxos" class="n" align="right">&#x2717;</td>
         <td data-col="ios" class="y">&#x2713;<a href="guide_guide_platforms_ios_plugin.md.html">(see details)</a></td>
         <td data-col="ubuntu" class="y">&#x2713;</td>
         <td data-col="winphone7" class="y">&#x2713;<a href="guide_guide_platforms_wp8_plugin.md.html">(see details)</a></td>
         <td data-col="winphone8" class="y">&#x2713;<a href="guide_guide_platforms_wp8_plugin.md.html">(see details)</a></td>
         <td data-col="win8" class="y">&#x2713;</td>
-        <td data-col="tizen" class="n">&#x2717;</td>
+        <td data-col="tizen" class="n" align="right">&#x2717;</td>
     </tr>
 
     <tr>
@@ -154,13 +154,13 @@ of the device APIs).
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
         <td data-col="android" class="y">&#x2713;</td>
         <td data-col="blackberry10" class="y">&#x2713;</td>
-        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="firefoxos" class="n" align="right">&#x2717;</td>
         <td data-col="ios" class="y">&#x2713;</td>
         <td data-col="ubuntu" class="y">&#x2713;</td>
         <td data-col="winphone7" class="y">&#x2713;</td>
         <td data-col="winphone8" class="y">&#x2713;</td>
-        <td data-col="win8" class="n">&#x2717;</td>
-        <td data-col="tizen" class="n">&#x2717;</td>
+        <td data-col="win8" class="n" align="right">&#x2717;</td>
+        <td data-col="tizen" class="n" align="right">&#x2717;</td>
     </tr>
 
     <tr>
@@ -168,7 +168,7 @@ of the device APIs).
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
         <td data-col="android" class="y">&#x2713;</td>
         <td data-col="blackberry10" class="y">&#x2713;</td>
-        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="firefoxos" class="n" align="right">&#x2717;</td>
         <td data-col="ios" class="y">&#x2713;(3GS+)</td>
         <td data-col="ubuntu" class="y">&#x2713;</td>
         <td data-col="winphone7" class="y">&#x2713;</td>
@@ -182,7 +182,7 @@ of the device APIs).
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
         <td data-col="android" class="y">&#x2713;</td>
         <td data-col="blackberry10" class="y">&#x2713;</td>
-        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="firefoxos" class="n" align="right">&#x2717;</td>
         <td data-col="ios" class="y">&#x2713;</td>
         <td data-col="ubuntu" class="y">&#x2713;</td>
         <td data-col="winphone7" class="y">&#x2713;</td>
@@ -201,8 +201,8 @@ of the device APIs).
         <td data-col="ubuntu" class="y">&#x2713;</td>
         <td data-col="winphone7" class="y">&#x2713;</td>
         <td data-col="winphone8" class="y">&#x2713;</td>
-        <td data-col="win8" class="n">&#x2717;</td>
-        <td data-col="tizen" class="n">&#x2717;</td>
+        <td data-col="win8" class="n" align="right">&#x2717;</td>
+        <td data-col="tizen" class="n" align="right">&#x2717;</td>
     </tr>
 
     <tr>
@@ -224,7 +224,7 @@ of the device APIs).
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
         <td data-col="android" class="y">&#x2713;</td>
         <td data-col="blackberry10" class="y">&#x2713;</td>
-        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="firefoxos" class="n" align="right">&#x2717;</td>
         <td data-col="ios" class="y">&#x2713;</td>
         <td data-col="ubuntu" class="y">&#x2713;</td>
         <td data-col="winphone7" class="y">&#x2713;</td>
@@ -238,13 +238,13 @@ of the device APIs).
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
         <td data-col="android" class="y">&#x2713;</td>
         <td data-col="blackberry10" class="y">&#x2713;</td>
-        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="firefoxos" class="n" align="right">&#x2717;</td>
         <td data-col="ios" class="y">&#x2713;</td>
         <td data-col="ubuntu" class="y">&#x2713;</td>
         <td data-col="winphone7" class="y">&#x2713;</td>
         <td data-col="winphone8" class="y">&#x2713;</td>
         <td data-col="win8" class="y">&#x2713;</td>
-        <td data-col="tizen" class="n">&#x2717;</td>
+        <td data-col="tizen" class="n" align="right">&#x2717;</td>
     </tr>
 
     <tr>
@@ -265,14 +265,14 @@ of the device APIs).
         <th><a class="external" href="https://github.com/apache/cordova-plugin-globalization/blob/master/doc/index.md">Globalization</a></th>
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
         <td data-col="android" class="y">&#x2713;</td>
-        <td data-col="blackberry10" class="n">&#x2717;</td>
-        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="blackberry10" class="n" align="right">&#x2717;</td>
+        <td data-col="firefoxos" class="n" align="right">&#x2717;</td>
         <td data-col="ios" class="y">&#x2713;</td>
         <td data-col="ubuntu" class="y">&#x2713;</td>
         <td data-col="winphone7" class="y">&#x2713;</td>
         <td data-col="winphone8" class="y">&#x2713;</td>
-        <td data-col="win8" class="n">&#x2717;</td>
-        <td data-col="tizen" class="n">&#x2717;</td>
+        <td data-col="win8" class="n" align="right">&#x2717;</td>
+        <td data-col="tizen" class="n" align="right">&#x2717;</td>
     </tr>
 
     <tr>
@@ -280,13 +280,13 @@ of the device APIs).
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
         <td data-col="android" class="y">&#x2713;</td>
         <td data-col="blackberry10" class="y">&#x2713;</td>
-        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="firefoxos" class="n" align="right">&#x2717;</td>
         <td data-col="ios" class="y">&#x2713;</td>
         <td data-col="ubuntu" class="y">&#x2713;</td>
         <td data-col="winphone7" class="y">&#x2713;</td>
         <td data-col="winphone8" class="y">&#x2713;</td>
         <td data-col="win8" class="p">uses iframe</td>
-        <td data-col="tizen" class="n">&#x2717;</td>
+        <td data-col="tizen" class="n" align="right">&#x2717;</td>
     </tr>
 
     <tr>
@@ -294,7 +294,7 @@ of the device APIs).
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
         <td data-col="android" class="y">&#x2713;</td>
         <td data-col="blackberry10" class="y">&#x2713;</td>
-        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="firefoxos" class="n" align="right">&#x2717;</td>
         <td data-col="ios" class="y">&#x2713;</td>
         <td data-col="ubuntu" class="y">&#x2713;</td>
         <td data-col="winphone7" class="y">&#x2713;</td>
@@ -308,7 +308,7 @@ of the device APIs).
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
         <td data-col="android" class="y">&#x2713;</td>
         <td data-col="blackberry10" class="y">&#x2713;</td>
-        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="firefoxos" class="n" align="right">&#x2717;</td>
         <td data-col="ios" class="y">&#x2713;</td>
         <td data-col="ubuntu" class="y">&#x2713;</td>
         <td data-col="winphone7" class="y">&#x2713;</td>
@@ -322,13 +322,13 @@ of the device APIs).
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
         <td data-col="android" class="y">&#x2713;</td>
         <td data-col="blackberry10" class="y">&#x2713;</td>
-        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="firefoxos" class="n" align="right">&#x2717;</td>
         <td data-col="ios" class="y">&#x2713;</td>
         <td data-col="ubuntu" class="y">&#x2713;</td>
         <td data-col="winphone7" class="y">&#x2713;</td>
         <td data-col="winphone8" class="y">&#x2713;</td>
         <td data-col="win8" class="y">&#x2713;</td>
-        <td data-col="tizen" class="n">&#x2717;</td>
+        <td data-col="tizen" class="n" align="right">&#x2717;</td>
     </tr>
 
     <tr>
@@ -336,7 +336,7 @@ of the device APIs).
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
         <td data-col="android" class="y">&#x2713;</td>
         <td data-col="blackberry10" class="y">&#x2713;</td>
-        <td data-col="firefoxos" class="n">&#x2717;</td>
+        <td data-col="firefoxos" class="n" align="right">&#x2717;</td>
         <td data-col="ios" class="y">&#x2713;</td>
         <td data-col="ubuntu" class="y">&#x2713;</td>
         <td data-col="winphone7" class="y">&#x2713;localStorage &amp; indexedDB</td>
