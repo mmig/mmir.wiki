@@ -1,9 +1,12 @@
 # MMIR Project Structure 
-This chapter describes the structure of MMIG Starter KIT (MSK). Figure 10 depicts the structure of MSK. If you are familiar with Cordova (previously PhoneGap), you may have noticed that MSK has the same structure as Cordova projects (v2.x). 
+This chapter describes the typical directory structure of a MMIR-based application.
+Figure 10 shows the structure of StarterKit example.
+If you are familiar with Cordova (previously PhoneGap), you may have noticed that the structure is similar to
+Cordova projects (v2.x). 
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/mmig/mmir/images/image006.png">
-<br>Figure 4: Basic directory structure for a MMIR application
+<br>Figure 4: Basic directory structure for a MMIR-based application
 </p>
 
 ## Naming Conventions for Models, Views, and Controllers 
@@ -21,7 +24,9 @@ As a result, you do not have to make additional configurations that tell the fra
 Table 2: Naming convention for controllers and views
 </div>
 
-The controller's class name should always start with an upper case letter. The file in which the controller's class is specified may begin with a lower case letter, but except for this, must have the same name.
+The controller's class name should always start with an upper case letter.
+The file in which the controller's class is specified may begin with a lower case letter, but except for this,
+must have the same name.
 
 _**LINKS TO:**_
 

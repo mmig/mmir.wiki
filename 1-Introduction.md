@@ -36,7 +36,10 @@ Contra:
 Building mobile web apps is a good way for creating portable solutions. It is an approach for mobile app development that when done right, will have you rewriting a lot less code to target the variety of devices that exist in the marketplace. A mobile web app is an application that is built with the core client web technologies if HTML, CSS, and JavaScript, and is specifically designed for mobile devices. 
 
 ## Hybrid Approach
-An alternative approach is developing cross-platform mobile applications using web technologies as well as native code. Such applications are able to interact with mobile device hardware, such as Accelerometer or GPS (native part), but they can implement all other functionalities web-based. For more details, see chapter Why Cordova __[TODO: LINK]__.
+An alternative approach is developing cross-platform mobile applications using web technologies as well as native code.
+Such applications are able to interact with mobile device hardware, such as Accelerometer or GPS (native part),
+but they can implement all other functionalities web-based.
+For more details, see section [Why Cordova](https://github.com/mmig/mmir/wiki/1-Introduction#why-cordova).
 
 ## Why Cordova
 Mobile development is a mess. Building applications for the major platforms – iPhone, Android, Windows Mobile, etc. – 
