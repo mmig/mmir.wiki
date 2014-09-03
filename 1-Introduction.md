@@ -357,7 +357,7 @@ jQuery Mobile (jQM) is an open source, touch-optimized web framework developed b
 
 With jQM developers can create applications that will run on a number of different platforms, not only the major ones (as iOS and Android). jQM is built around the principle of progressive enhancement, meaning any jQM application will work in many browsers, even those that do not support JavaScript. Another important aspect is the small file size of the jQM library, specifically designed for mobile usage.
 
-For more information on jQM visit http://jquerymobile.com/.
+For more information on jQM see http://jquerymobile.com/.
 
 
 ----

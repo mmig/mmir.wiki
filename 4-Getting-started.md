@@ -17,7 +17,7 @@ For development based on the MMIR Starter Kit application
 
 - Download and install Android SDK (2.2+)
 - Download and install ADT Plugin
-- Download the MMIG-StarterKit.zip 
+- Download the MMIR-StarterKit.zip 
 
 You should also ensure that you have created at least one Android virtual device (AVD): in 
 Eclipse select the **Java** perspective and open from the menu **Window &#8594; Android Virtual Device Manager**; 
