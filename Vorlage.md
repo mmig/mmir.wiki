@@ -7,10 +7,34 @@
 
 # Create Images
 
+Images are referenced by an absolute URL `https://raw.githubusercontent.com/wiki/...`
+
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/mmig/mmir/images/image006.png">
+<img width="10%" src="https://raw.githubusercontent.com/wiki/mmig/mmir/images/image006.png">
 <br>Figure 4: Basic directory structure for a MMIR application
 </p>
+
+==========================================================================================================
+
+# Within Site References
+
+References to other sections are done by an absolute URL `https://github.com/mmig/mmir/wiki/...`
+
+* With markdown syntax
+   ```
+see section [Application State Definitions](https://github.com/mmig/mmir/wiki/3.4-Application-State-Definitions)
+````
+   ...renders to:<br>
+   see section [Application State Definitions](https://github.com/mmig/mmir/wiki/3.4-Application-State-Definitions)
+
+* With HTML syntax
+   ```
+cf. section <a href="https://github.com/mmig/mmir/wiki/4.3-Building-MMIR-StarterKit">Building MMIR StarterKit</a>
+````
+   ...renders to:<br>
+   cf. section <a href="https://github.com/mmig/mmir/wiki/4.3-Building-MMIR-StarterKit">Building MMIR StarterKit</a>
+
+
 
 ==========================================================================================================
 
