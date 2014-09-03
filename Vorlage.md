@@ -52,18 +52,62 @@ TABLE 4: Basic directory structure for a MMIR application
 
 ==========================================================================================================
 
-# Footnotes
-
-This is a Footnote [ [&#8727;] ](#fn1).
-This is one <a href="#fn2">[&#8224;]</a> inside a html block.
-And another one [ [&#8734;] ](#fn3)..
+# Checkmark Symbols (yes | no)
 
 ---
-Footnote | Description
+Symbol | Unicode
 ---|---
-<a name="fn1" href="#fn1">[&#8727;]</a> | The Apache Cordova project was started off with the donation of code from PhoneGap. Now PhoneGap is a distribution using the Open Source code base of Cordova.
-<a name="fn2" href="#fn2">[&#8224;]</a> | Source: http://phonegap.com/about/feature/
-<a name="fn3" href="#fn3">[&#8734;]</a> | see ISO 639-1 specifiaction
+&#x2713; yes| `&#x2713;`
+&#x2717; no | `&#x2717;`
+
+==========================================================================================================
+
+# Footnotes
+
+Footnotes use a symbol (see table below) and a within-page-link:
+by convention the link starts with `fn-...` followed by a descriptive name (should be unique across the site!);
+individual words within the name are separated by `-`. The _back-links_ have the same name, with the
+ `-backlink` post-pended: `fn-the-name` &#8594; `fn-the-name-backlink`.
+
+
+1. This is a <a name="fn-footnote-test-backlink">Footnote</a> [ [&#8727;]](#fn-footnote-test)
+including "backlinking" from the footnote.
+   
+   ```html
+This is a <a name="fn-footnote-test-backlink">Footnote</a> [ [&#8727;]](#fn-footnote-test)
+including "backlinking" from the footnote.
+```
+
+2. This is one <a name="fn-html-footnote-backlink" href="#fn-html-footnote">[&#8224;]</a> inside a html block.
+   
+   ```html
+This is one <a name="fn-html-footnote-backlink" href="#fn-html-footnote">[&#8224;]</a> inside a html block.
+```
+3. And another <a name="fn-footnote-test-backlink">one</a> [ [&#8734;]](#fn3).
+   
+   ```html
+<a name="fn-footnote-test-backlink">Footnote</a> [ [&#8727;] ](#fn-footnote-test)
+```
+
+
+... and these are the footnotes, placed at the very bottom of the text/page:
+```html
+_<a name="fn-footnote-test" href="#fn-footnote-test-backlink">[&#8727;]</a>
+ The Apache Cordova project was started off with the donation of code from PhoneGap. Now PhoneGap is a distribution using the Open Source code base of Cordova._
+ 
+_<a name="fn2" href="#fn2">[&#8224;]</a> Source: http://phonegap.com/about/feature/_
+
+_<a name="fn3" href="#fn3">[&#8734;]</a> see ISO 639-1 specifiaction_
+```
+renders to:
+
+----
+_<a name="fn-footnote-test" href="#fn-footnote-test-backlink">[&#8727;]</a>
+ The Apache Cordova project was started off with the donation of code from PhoneGap. Now PhoneGap is a distribution using the Open Source code base of Cordova._
+ 
+_<a name="fn-html-footnote" href="#fn-html-footnote-backlink">[&#8224;]</a> Source: http://phonegap.com/about/feature/_
+
+_<a name="fn3" href="#fn3">[&#8734;]</a> see ISO 639-1 specifiaction_
 
 ## Symbols
 
@@ -87,4 +131,20 @@ Symbol (HTML) | Symbol (Unicode)
 
 
 ==========================================================================================================
+==========================================================================================================
 
+# Footnotes (OLD STYLE)
+
+This is a Footnote [ [&#8727;] ](#fn1).
+
+This is one <a href="#fn2">[&#8224;]</a> inside a html block.
+
+And another one [ [&#8734;] ](#fn3).
+
+---
+Footnote | Description
+---|---
+<a name="fn1" href="#fn1">[&#8727;]</a> | The Apache Cordova project was started off with the donation of code from PhoneGap. Now PhoneGap is a distribution using the Open Source code base of Cordova.
+<a name="fn2" href="#fn2">[&#8224;]</a> | Source: http://phonegap.com/about/feature/
+<a name="fn3" href="#fn3">[&#8734;]</a> | see ISO 639-1 specifiaction
+==========================================================================================================
