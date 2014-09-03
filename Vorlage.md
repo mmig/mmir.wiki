@@ -70,11 +70,11 @@ individual words within the name are separated by `-`. The _back-links_ have the
  `-backlink` post-pended: `fn-the-name` &#8594; `fn-the-name-backlink`.
 
 
-1. This is a <a name="fn-footnote-test-backlink">Footnote</a> [ [&#8727;]](#fn-footnote-test)
+1. This is a Footnote <a name="fn-footnote-test-backlink">[ [&#8727;]](#fn-footnote-test)</a>
 including "backlinking" from the footnote.
    
    ```html
-This is a <a name="fn-footnote-test-backlink">Footnote</a> [ [&#8727;]](#fn-footnote-test)
+This is a Footnote <a name="fn-footnote-test-backlink">[ [&#8727;]](#fn-footnote-test)</a>
 including "backlinking" from the footnote.
 ```
 
@@ -83,31 +83,38 @@ including "backlinking" from the footnote.
    ```html
 This is one <a name="fn-html-footnote-backlink" href="#fn-html-footnote">[&#8224;]</a> inside a html block.
 ```
-3. And another <a name="fn-footnote-test-backlink">one</a> [ [&#8734;]](#fn3).
+3. And another one <a name="fn-another-footnote-test-backlink">[ [&#8734;]](#fn3)</a>.
    
    ```html
-<a name="fn-footnote-test-backlink">Footnote</a> [ [&#8727;] ](#fn-footnote-test)
+And another one <a name="fn-another-footnote-test-backlink">[ [&#8734;]](#fn3)</a>.
 ```
 
 
-... and these are the footnotes, placed at the very bottom of the text/page:
+... and these are the actual footnotes, placed at the very bottom of the text/page:
 ```html
-_<a name="fn-footnote-test" href="#fn-footnote-test-backlink">[&#8727;]</a>
- The Apache Cordova project was started off with the donation of code from PhoneGap. Now PhoneGap is a distribution using the Open Source code base of Cordova._
+----
+_<a name="fn-footnote-test" href="#fn-footnote-test-backlink">[&#8727;]</a> 
+  The Apache Cordova project was started off with the donation of code from PhoneGap.
+  Now PhoneGap is a distribution using the Open Source code base of Cordova._
  
-_<a name="fn2" href="#fn2">[&#8224;]</a> Source: http://phonegap.com/about/feature/_
+_<a name="fn-html-footnote" href="#fn-html-footnote-backlink">[&#8224;]</a>
+  Source: http://phonegap.com/about/feature/_
 
-_<a name="fn3" href="#fn3">[&#8734;]</a> see ISO 639-1 specifiaction_
+_<a name="fn-another-footnote-test" href="#fn-another-footnote-test-backlink">[&#8734;]</a>
+  see ISO 639-1 specifiaction_
 ```
 renders to:
 
 ----
-_<a name="fn-footnote-test" href="#fn-footnote-test-backlink">[&#8727;]</a>
- The Apache Cordova project was started off with the donation of code from PhoneGap. Now PhoneGap is a distribution using the Open Source code base of Cordova._
+_<a name="fn-footnote-test" href="#fn-footnote-test-backlink">[&#8727;]</a> 
+  The Apache Cordova project was started off with the donation of code from PhoneGap.
+  Now PhoneGap is a distribution using the Open Source code base of Cordova._
  
-_<a name="fn-html-footnote" href="#fn-html-footnote-backlink">[&#8224;]</a> Source: http://phonegap.com/about/feature/_
+_<a name="fn-html-footnote" href="#fn-html-footnote-backlink">[&#8224;]</a>
+  Source: http://phonegap.com/about/feature/_
 
-_<a name="fn3" href="#fn3">[&#8734;]</a> see ISO 639-1 specifiaction_
+_<a name="fn-another-footnote-test" href="#fn-another-footnote-test-backlink">[&#8734;]</a>
+  see ISO 639-1 specifiaction_
 
 ## Symbols
 
