@@ -1,6 +1,6 @@
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/mmig/mmir/images/logo.png">
+<img width="30%" src="https://raw.githubusercontent.com/wiki/mmig/mmir/images/logo.png">
 </p>
 
 Welcome to the wiki for the MMIR (Mobile Multimodal Interaction and Rendering) framework!
