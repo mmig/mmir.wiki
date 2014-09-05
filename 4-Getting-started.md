@@ -128,8 +128,10 @@ Now, in order to add the MMIR framework, do the following:
        ```
      
   3. copy the JavaScript application code and the main ```index.html``` into ```DIR/www```
-     (you can use the [example index.html](./www-example/index.html) and 
-      [app.js](./www-example/app.js) as starting point)
+     (you can use the 
+       [example index.html](https://github.com/mmig/mmir-cordova/blob/master/www-example/index.html) and 
+       [app.js](https://github.com/mmig/mmir-cordova/blob/master/www-example/app.js)
+      as starting point)
   
   4. copy the the [MMIR-library][1] files into the sub-directory ```DIR/www/mmirf```
      
@@ -196,6 +198,10 @@ root project, that are triggered by using the command ```cordova build```
 
 TODO
 
+[0]: https://github.com/mmig/mmir-cordova
+[1]: https://github.com/mmig/mmir-lib
+[2]: https://github.com/mmig/mmir-tooling
+[3]: http://ant.apache.org/
 
 ---------------------------------------------------------------------
 
