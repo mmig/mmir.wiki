@@ -28,6 +28,13 @@ The controller's class name should always start with an upper case letter.
 The file in which the controller's class is specified may begin with a lower case letter, but except for this,
 must have the same name.
 
+
+----
+
+[< previous: "What is MMIR"](./2-What-is-MMIR) | [next: "The WWW Directory" >](./3.1-WWW-Directory)
+
+----
+
 _**LINKS TO:**_
 
 _**1. WWW**_

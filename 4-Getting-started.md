@@ -283,6 +283,9 @@ the plugin from http://code.google.com/p/adt-addons/ **&#8594; Android Sources**
 You can use the update site http://adt-addons.googlecode.com/svn/trunk/source/com.android.ide.eclipse.source.update/ for 
 installing the **Android Sources** plugin.
 
+----
+
+[< previous: "Setup MMIR for Internationalization"](./3.9-Setup-MMIR-for-Internationalization) | [next: "Import MMIR StarterKit into Eclipse" >](./4.1-Import-MMIR-StarterKit-into-Eclipse)
 
 ----
 _<a name="fn-eclipse-html-editor" href="#fn-eclipse-html-editor-backlink">[&#8855;]</a>

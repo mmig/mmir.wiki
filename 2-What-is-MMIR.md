@@ -66,3 +66,7 @@ The Interaction Manager (IM) holds the dialog description. The processing of MMI
 <img src="https://raw.githubusercontent.com/wiki/mmig/mmir/images/image005.png">
 <br>Figure 3: Interaction manager
 </p>
+
+----
+
+[< previous: "Introduction"](./1-Introduction) | [next: "MMIR Project Structure" >](./3-MMIR-Project-Structure)
