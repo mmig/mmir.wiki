@@ -32,10 +32,3 @@ must have the same name.
 ----
 
 [< previous: "What is MMIR"](./2-What-is-MMIR) | [next: "The WWW Directory" >](./3.1-WWW-Directory)
-
-----
-
-_**LINKS TO:**_
-
-_**1. WWW**_
-_**2. Setup and Configuration and Add new Stuff**_
