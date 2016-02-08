@@ -5,7 +5,7 @@ If you are familiar with Cordova (previously PhoneGap), you may have noticed tha
 Cordova projects (v2.x). 
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/mmig/mmir/images/image006.png">
+<img src="https://raw.githubusercontent.com/wiki/mmig/mmir/images/image006_new.png">
 <br>Figure 4: Basic directory structure for a MMIR-based application
 </p>
 
