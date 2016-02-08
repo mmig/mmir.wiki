@@ -362,6 +362,7 @@ With jQM developers can create applications that will run on a number of differe
 
 For more information on jQM see http://jquerymobile.com/.
 
+[next: "What is MMIR" >](./2-What-is-MMIR)
 
 ----
 
