@@ -14,7 +14,7 @@ The framework uses naming conventions in order to keep the configuration simple.
 
 As a result, you do not have to make additional configurations that tell the framework for instance "view XY for controller AB can be found in location IJ". Instead the framework derives all this information from the controller's name.
 
-   |Description|Example
+&nbsp;|Description|Example
 ---|---|---
 **[controller name]**|the controller's class name|`CalendarExample`
 **\controllers\\[controller name].js**|File name for controller implementation|`calendarExample.js`

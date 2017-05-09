@@ -54,7 +54,6 @@ of the device APIs).
 
 
 <table class="compat" width="100%">
-<thead>
     <tr>
         <th>
         </th>
@@ -73,10 +72,6 @@ of the device APIs).
 <!--        <th><tt>firefoxos</tt></th> -->
         <th><tt>tizen</tt></th>
     </tr>
-
-</thead>
-
-<tbody>
     <tr>
         <th><a href="guide_cli_index.md.html">cordova<br>CLI</a></th>
         <td data-col="amazon-fireos" class="y">&#x2713;Mac, Windows, Linux</td>
@@ -90,7 +85,6 @@ of the device APIs).
         <td data-col="win8" class="y">&#x2713;</td>
         <td data-col="tizen" class="n" align="right">&#x2717;</td>
     </tr>
-
     <tr>
         <th><a href="guide_hybrid_webviews_index.md.html">Embedded<br>WebView</a></th>
         <td data-col="amazon-fireos" class="y">&#x2713;<a href="guide_platforms_amazonfireos_webview.md.html">(see details)</a></td>
@@ -104,7 +98,6 @@ of the device APIs).
         <td data-col="win8" class="n" align="right">&#x2717;</td>
         <td data-col="tizen" class="n" align="right">&#x2717;</td>
     </tr>
-
     <tr>
         <th><a href="guide_hybrid_plugins_index.md.html">Plug-in<br>Interface</a></th>
          <td data-col="amazon-fireos" class="y">&#x2713;<a href="guide_guide_platforms_amazonfireos_plugin.md.html">(see details)</a></td>
@@ -118,12 +111,10 @@ of the device APIs).
         <td data-col="win8" class="y">&#x2713;</td>
         <td data-col="tizen" class="n" align="right">&#x2717;</td>
     </tr>
-
     <tr>
         <th></th>
         <th colspan="20">Platform APIs</th>
     </tr>
-
     <tr>
         <th><a class="external" href="https://github.com/apache/cordova-plugin-device-motion/blob/master/doc/index.md">Accelerometer</a></th>
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
@@ -137,7 +128,6 @@ of the device APIs).
         <td data-col="win8" class="y">&#x2713;</td>
         <td data-col="tizen" class="y">&#x2713;</td>
     </tr>
-
     <tr>
         <th><a class="external" href="https://github.com/apache/cordova-plugin-camera/blob/master/doc/index.md">Camera</a></th>
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
@@ -151,7 +141,6 @@ of the device APIs).
         <td data-col="win8" class="y">&#x2713;</td>
         <td data-col="tizen" class="y">&#x2713;</td>
     </tr>
-
     <tr>
         <th><a class="external" href="https://github.com/apache/cordova-plugin-media-capture/blob/master/doc/index.md">Capture</a></th>
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
@@ -165,7 +154,6 @@ of the device APIs).
         <td data-col="win8" class="n" align="right">&#x2717;</td>
         <td data-col="tizen" class="n" align="right">&#x2717;</td>
     </tr>
-
     <tr>
         <th><a class="external" href="https://github.com/apache/cordova-plugin-device-orientation/blob/master/doc/index.md">Compass</a></th>
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
@@ -179,7 +167,6 @@ of the device APIs).
         <td data-col="win8" class="y">&#x2713;</td>
         <td data-col="tizen" class="y">&#x2713;</td>
     </tr>
-
     <tr>
         <th><a class="external" href="https://github.com/apache/cordova-plugin-network-information/blob/master/doc/index.md">Connection</a></th>
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
@@ -193,7 +180,6 @@ of the device APIs).
         <td data-col="win8" class="y">&#x2713;</td>
         <td data-col="tizen" class="y">&#x2713;</td>
     </tr>
-
     <tr>
         <th><a class="external" href="https://github.com/apache/cordova-plugin-contacts/blob/master/doc/index.md">Contacts</a></th>
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
@@ -207,7 +193,6 @@ of the device APIs).
         <td data-col="win8" class="n" align="right">&#x2717;</td>
         <td data-col="tizen" class="n" align="right">&#x2717;</td>
     </tr>
-
     <tr>
         <th><a class="external" href="https://github.com/apache/cordova-plugin-device/blob/master/doc/index.md">Device</a></th>
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
@@ -221,7 +206,6 @@ of the device APIs).
         <td data-col="win8" class="y">&#x2713;</td>
         <td data-col="tizen" class="y">&#x2713;</td>
     </tr>
-
     <tr>
         <th><a href="cordova_events_events.md.html">Events</a></th>
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
@@ -235,7 +219,6 @@ of the device APIs).
         <td data-col="win8" class="y">&#x2713;</td>
         <td data-col="tizen" class="y">&#x2713;</td>
     </tr>
-
     <tr>
         <th><a class="external" href="https://github.com/apache/cordova-plugin-file/blob/master/doc/index.md">File</a></th>
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
@@ -249,7 +232,6 @@ of the device APIs).
         <td data-col="win8" class="y">&#x2713;</td>
         <td data-col="tizen" class="n" align="right">&#x2717;</td>
     </tr>
-
     <tr>
         <th><a class="external" href="https://github.com/apache/cordova-plugin-geolocation/blob/master/doc/index.md">Geolocation</a></th>
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
@@ -263,7 +245,6 @@ of the device APIs).
         <td data-col="win8" class="y">&#x2713;</td>
         <td data-col="tizen" class="y">&#x2713;</td>
     </tr>
-
     <tr>
         <th><a class="external" href="https://github.com/apache/cordova-plugin-globalization/blob/master/doc/index.md">Globalization</a></th>
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
@@ -277,7 +258,6 @@ of the device APIs).
         <td data-col="win8" class="n" align="right">&#x2717;</td>
         <td data-col="tizen" class="n" align="right">&#x2717;</td>
     </tr>
-
     <tr>
         <th><a class="external" href="https://github.com/apache/cordova-plugin-inappbrowser/blob/master/doc/index.md">InAppBrowser</a></th>
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
@@ -291,7 +271,6 @@ of the device APIs).
         <td data-col="win8" class="p">uses iframe</td>
         <td data-col="tizen" class="n" align="right">&#x2717;</td>
     </tr>
-
     <tr>
         <th><a class="external" href="https://github.com/apache/cordova-plugin-media/blob/master/doc/index.md">Media</a></th>
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
@@ -305,7 +284,6 @@ of the device APIs).
         <td data-col="win8" class="y">&#x2713;</td>
         <td data-col="tizen" class="y">&#x2713;</td>
     </tr>
-
     <tr>
         <th><a class="external" href="https://github.com/apache/cordova-plugin-dialogs/blob/master/doc/index.md">Notification</a></th>
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
@@ -319,7 +297,6 @@ of the device APIs).
         <td data-col="win8" class="y">&#x2713;</td>
         <td data-col="tizen" class="y">&#x2713;</td>
     </tr>
-
     <tr>
         <th><a class="external" href="https://github.com/apache/cordova-plugin-splashscreen/blob/master/doc/index.md">Splashscreen</a></th>
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
@@ -333,7 +310,6 @@ of the device APIs).
         <td data-col="win8" class="y">&#x2713;</td>
         <td data-col="tizen" class="n" align="right">&#x2717;</td>
     </tr>
-
     <tr>
         <th><a href="cordova_storage_storage.md.html">Storage</a></th>
         <td data-col="amazon-fireos" class="y">&#x2713;</td>
@@ -347,8 +323,6 @@ of the device APIs).
         <td data-col="win8" class="y">&#x2713;localStorage &amp; indexedDB</td>
         <td data-col="tizen" class="y">&#x2713;</td>
     </tr>
-
-</tbody>
 </table>
 <p align="center" class="caption">Table 1: Comparison of supported features by Cordova on different
 platforms <em>(<a href="http://docs.phonegap.com/en/3.5.0/guide_support_index.md.html">source</a>)</em>
