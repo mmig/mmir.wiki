@@ -17,6 +17,7 @@ to create a new Cordova 3.x project and/or add MMIR to an existing Cordova 3.x p
 
 <img align="left" width="10%" src="https://raw.githubusercontent.com/wiki/mmig/mmir/images/icon-info.png" alt="attention">
 <img align="right" width="10%" src="https://raw.githubusercontent.com/wiki/mmig/mmir/images/icon-note.png" alt="attention">
+
 >
 > &nbsp;
 > 
@@ -29,7 +30,7 @@ to create a new Cordova 3.x project and/or add MMIR to an existing Cordova 3.x p
 
 ### Add MMIR Resources To An Existing Cordova Project
 
-Starting with your Cordova 3 project which should look something like this
+Starting with your Cordova 5 (or later version) project which should look something like this
 
     hooks/
     merges/
@@ -40,21 +41,18 @@ Starting with your Cordova 3 project which should look something like this
 
 create a new sub-direcotry `build/`.
 
-Then, copy the the contents of the [MMIR tooling][2] repository into 
+Then, copy the the contents of the [MMIR tooling][2] repository into
 sub-directory `build/`.
 
-Go into the new sub-directory and execute the default [ANT][3] task in
-`build/build.xml` (e.g. execute `ant` in directory `build/`).
+Go into the new sub-directory and execute `npm install` and then `gulp` (i.e. execute these commands in directory `build/`).
 
 This will copy some files into the Cordova-project's root directory
 (as well as some files into `hooks/before_prepare/`):
-    
+
     build/
     mmir-build.properties
     mmir-build.settingsDefault
-    mmir-build.xml
-    mmir-parse.xml
-    
+
 Then you can use the contents of `www-example/` from [mmir-tooling][0] as starting point for
 your application code in `www/`.
 
@@ -62,10 +60,10 @@ _NOTE_: You should replace the contents of `www/mmirf/` with a current version f
 
 ### Create A New Cordova Project (Cordova CLI)
 
-after creating a new Cordova project using ```cordova create DIR PACKAGE+APPNAME APPNAME```,
-change into the newly created project directory ```DIR```.
+after creating a new Cordova project using `cordova create DIR PACKAGE+APPNAME APPNAME`,
+change into the newly created project directory `DIR`.
 
-The contents of ```DIR``` should look something like:
+The contents of `DIR` should look something like:
 
     hooks/
     merges/
@@ -78,18 +76,26 @@ Now, in order to add the MMIR framework, do the following:
 
 1. add platforms, e.g. Android:
 
-   `cordova platform add android`  
-   
-2. add plugin-dependencies 
-   (i.e. Cordova plugins required by the MMIR framework; 
+   `cordova platform add android`
+
+   and you may also want to add the whitelist plugin
+
+   `cordova-plugin-whitelist` _(the recommended whitelist plugin)__
+
+   or
+
+   `cordova-plugin-legacy-whitelist` _(the backwards-compatible whitelist plugin)__
+
+2. add plugin-dependencies
+   (i.e. Cordova plugins required by the MMIR framework;
     for specific dependency details see below)
-    
-   `cordova plugin add org.apache.cordova.media`
-   
-   `cordova plugin add org.apache.cordova.network-information`
-   
-   `cordova plugin add org.apache.cordova.vibration`
-   
+
+   `cordova plugin add cordova-plugin-media`
+
+   `cordova plugin add cordova-plugin-network-information`
+
+   `cordova plugin add cordova-plugin-vibration`
+
 3. edit `config.xml`: the `src` attribute of the `content` tag should
    be modified to set the query parameter of the URL:
    ```xml
@@ -99,117 +105,84 @@ Now, in order to add the MMIR framework, do the following:
   to allow HTTPS access to domain `www.some-site.com`:
    ```xml
    <access origin="https://www.some-site.com*"/>
-   ``` 
+   ```
 
 
 4. add the MMIR framework
 
-  1. add the _SCION queue plugin_
-     
+   1. add the _SCION queue plugin_
+
      `cordova plugin add  https://github.com/mmig/mmir-plugin-scionqueue.git`
-     
-  2. copy the [MMIR tooling][2] files into sub-directory `build/`
+
+   2. copy the [MMIR tooling][2] files into sub-directory `build/`
      of the newly created Cordova project at `DIR`
      * there should not exist a directory `build/` yet, so you should create it
      * after copying the files into `build/`, go into this new sub-direcotry and
-       exectue the default ANT build task from `build/build.xml`.
+       exectue `npm install` and then `gulp`.
        This will copy some scripts into `hooks/before_prepare` as well as
-       several ANT build / configuration files into the root directory `DIR`
+       several configuration files into the root directory `DIR`
        (these will have the prefix `mmir-` in their file name):
-       
+
        ```
        ...
        hooks/before_prepare/**
        mmir-build.properties
        mmir-build.settingsDefault
-       mmir-build.xml
-       mmir-parse.xml
+       mmir-build.settings
        ...
        ```
-     
-  3. copy the JavaScript application code and the main `index.html` into `DIR/www`
-     (you can use the 
-       [example index.html](https://github.com/mmig/mmir-cordova/blob/master/www-example/index.html) and 
+
+   3. copy the JavaScript application code and the main `index.html` into `DIR/www`
+     (you can use the
+       [example index.html](https://github.com/mmig/mmir-cordova/blob/master/www-example/index.html) and
        [app.js](https://github.com/mmig/mmir-cordova/blob/master/www-example/app.js)
       as starting point)
-  
-  4. copy the the [MMIR-library][1] files into the sub-directory `DIR/www/mmirf`
-     
-5. build the project for all installed platforms using the command `cordova build` 
+
+   4. copy the the [MMIR-library][1] files into the sub-directory `DIR/www/mmirf`
+
+   5. you may also want to add platform specific _speech modules_ for speech input (recognition)
+     and speech output (synthesis), e.g. the [Android Speech Plugin][4]:
+
+     `cordova plugin add  https://github.com/mmig/mmir-plugin-speech-android.git`
+
+    or the [Nuance Speech Plugin][5] (besides Android also supports iOS but
+    requires credentials, i.e. developer account ect.; see the plugin's
+    [README][6] file for more details)
+
+5. build the project for all installed platforms using the command `cordova build`
 
    NOTE: You may have to create / configure `mmir-build.settings` within the project's root
          directory `DIR`. If this file does not exist yet, it will be created automatically
-         as a copy of `mmir-build.settingsDefault`. You may have to edit 
-         `mmir-build.settings` to match your build environment (see comments within the 
-         file for more information). 
-         
+         as a copy of `mmir-build.settingsDefault`. You may have to edit
+         `mmir-build.settings` to match your build environment (see comments within the
+         file for more information).
+
    NOTE: If you want to update the platforms (with changes you made in `/www`) without triggering
          a complete build, you can use the command `cordova prepare`.
 
 --
 ### Use Cordova Platform-Specific Resources
 
-If, after the first build, you want to continue the development with platform-specific
-tools (i.e. only work on / modify resources located under the `/platform` directory
-of the Cordova project), you can _transfer_ the build-tools for the MMIR framework / resources
-into the platform-specific sub-directories and use them there (see also the Cordova 
-documentation for more details about platform specific development).
+See the [Cordova documentation][7] for platform specific
+development guides, .e.g. the guide for [Android][8].
 
-Firstly, copy the ANT build files and settings for MMIR (i.e. the files in the root directory
-with prefix  `mmir-`) over to the root directory of the platform-specific project, along
-with the `/build` directory.
-
-You may need to modify the settings in `build.properties` to match the platform-specific
-file structure.
-
-
-#### Android Platform
-
-For _Android_ you have to copy the files/directories into the
-platform-specific project in `platform/android/`.
-
-The you have to change the property `baseDir` in the file `build.properties`.
-This property specifies the location for the web resources (i.e. the `/www` directory):
-change this from
-
-    baseDir=./
-    
-to
-
-    baseDir=assets/
-    
-in order to specify, that the project's web resources can be found in directory `assets/www`
-of the platform-specific project.
-
-
-
-For Android, Cordova automatically generates `build.xml` and `custom_rules.xml`. In order
-to integrate the MMIR build process, you can modify `custom_rules.xml` by adding the 
-following target:
-```xml
-<target name="-pre-build">
-	<ant antfile="mmir-build.xml" target="compileAllNodeJs"></ant>
-	<ant antfile="mmir-parse.xml" target="parseTemplatesNodeJsEnv"></ant>
-</target>
-```
-
-This will trigger the same build processes, as the _hooks_ in the (platform-independent) Cordova
-root project, that are triggered by using the command `cordova prepare` (or `cordova build`)
-(i.e. the hooks specified in `hooks/before_prepare`).
-
-#### xxxx Platform
-
-TODO
 
 [0]: https://github.com/mmig/mmir-cordova
 [1]: https://github.com/mmig/mmir-lib
 [2]: https://github.com/mmig/mmir-tooling
-[3]: http://ant.apache.org/
+[3]: https://gulpjs.com/
+[4]: https://github.com/mmig/mmir-plugin-speech-android
+[5]: https://github.com/mmig/mmir-plugin-speech-nuance
+[6]: https://github.com/mmig/mmir-plugin-speech-nuance/blob/master/README.md
+[7]: https://cordova.apache.org/docs
+[8]: https://cordova.apache.org/docs/en/latest/guide/platforms/android/index.html
+
 
 ---------------------------------------------------------------------
 
 <img align="left" width="10%" src="https://raw.githubusercontent.com/wiki/mmig/mmir/images/icon-info.png" alt="attention">
 <img align="right" width="10%" src="https://raw.githubusercontent.com/wiki/mmig/mmir/images/icon-note.png" alt="attention">
+
 >
 > &nbsp;
 > 
@@ -299,5 +272,6 @@ _<a name="fn-eclipse-html-editor" href="#fn-eclipse-html-editor-backlink">[&#885
 
 _<a name="fn-android3-source-code" href="#fn-android3-source-code-backlink">[&#8869;]</a>
   Note, that currently no source code is available for Android ver. 3.x._
+
 
 [mmir-cordova]: https://github.com/mmig/mmir-cordova
