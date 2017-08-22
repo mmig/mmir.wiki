@@ -1,8 +1,6 @@
 
 [Main Page](https://github.com/mmig/mmir/wiki)
-
---
-
+----
 * [1 Introduction](https://github.com/mmig/mmir/wiki/1-Introduction)
 * [2 What is MMIR](https://github.com/mmig/mmir/wiki/2-What-is-MMIR)
 * [3 MMIR Project Structure](https://github.com/mmig/mmir/wiki/3-MMIR-Project-Structure)
@@ -26,7 +24,6 @@
   * [4.6 Expanding Models](https://github.com/mmig/mmir/wiki/4.6-Expanding-Models)
   * [4.7 Expand Application Dictionaries](https://github.com/mmig/mmir/wiki/4.7-Expand-Application-Dictionaries)
   * [4.8 Expand Dialog Description (SCXML)](https://github.com/mmig/mmir/wiki/4.8-Expand-Dialog-Description-(SCXML))
-
---
+----
 
 _[Templates](https://github.com/mmig/mmir/wiki/Vorlage)_
